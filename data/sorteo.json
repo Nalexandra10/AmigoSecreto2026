@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "evento": "Amigo Secreto 2026",
+  "creado": "2026-12-11T13:25:59.392Z",
+  "asignaciones": {
+    "2700a6f9bc172956951a48df7765f823": {
+      "iv": "RNI-Df9vRSijq2I1",
+      "datos": "7HJXVlhxyIiTkTZXSw79PRGAQNUgB-JxvL0IM9u2C1_hk2eWmLPHlJOV4g"
+    },
+    "5edd806af563438da5cc80b266185708": {
+      "iv": "kXFFx5-fRVgFo4sJ",
+      "datos": "SC2oOjz-BtYI8MkpjSiyrrs5_66RC4QqQlZKGCAelqm7ikgno1Ga8jdJmcY"
+    },
+    "78fe774d2d7882a43c6331322b3b6ecc": {
+      "iv": "UliqAX0TpSxG4vDc",
+      "datos": "H2GSinR0V-3Sj_d2egN7cLd366VzK8fYWfjVkW7PypFm321lAUDYN2aIFw"
+    },
+    "7f2efad4961fe63baeafb9d609a5584b": {
+      "iv": "_uu_QDNODtMsA5m7",
+      "datos": "T09v2ia9ffTuZcQ1JoGmAPGjJXV9NHgyQ0mSFAEHMQG0NOakUjmfqmOVjmM"
+    },
+    "9707a1372c76e98f8314eb6b3ddfac25": {
+      "iv": "8d668hmjASXWAjtc",
+      "datos": "swIJxnjkyLb9K3yh8CuqmcV8LY9ZcGSSRvcx2fsVkkhEuTKW_dU_ugtCYNwy"
+    },
+    "9e586f534f9757c50dd2696b1dc9c237": {
+      "iv": "y8KOgJ8Ysnjz5qDH",
+      "datos": "hiGTg-gXAdoAYbV4SnO7wuNY8aPjjXk1uONSGLeS_Cd-GLFuGB4f8vDd4ns"
+    },
+    "a46976558c7e359c494a7b2112ab66fc": {
+      "iv": "h3MMGyolBW7FQ47B",
+      "datos": "v8_5TFD3_wttdMg6Q9cb1gUDKpbhueaitYQO5PfTwgEPc8I5YAO3gZ0hvcU"
+    },
+    "c30cf1225ae711d1cb4c7da0def8305a": {
+      "iv": "r7HQq9P4-jBQ4d_-",
+      "datos": "JWYzfPCfu7AyL74tVPUtlJsYbEoa1ufgg4jfU_-9VEgJe287gpf3Ukxp58fG"
+    }
+  }
+}

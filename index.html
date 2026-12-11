@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0b2b1f">
+  <title>Amigo Secreto 2026</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="nieve" aria-hidden="true"></div>
+  <canvas id="confeti" aria-hidden="true"></canvas>
+
+  <main class="tarjeta">
+    <header>
+      <p class="adorno" aria-hidden="true">✦ ❄ ✦</p>
+      <h1>Amigo Secreto <span>2026</span></h1>
+    </header>
+
+    <!-- Estado: cargando -->
+    <section id="vista-cargando" class="vista">
+      <p class="sub">Preparando tu regalo…</p>
+    </section>
+
+    <!-- Estado: sin enlace / enlace inválido -->
+    <section id="vista-error" class="vista" hidden>
+      <p class="icono-grande" aria-hidden="true">🎄</p>
+      <p class="sub" id="texto-error">Abrí el enlace privado que te enviaron por WhatsApp para descubrir a tu amigo secreto.</p>
+    </section>
+
+    <!-- Estado: caja lista para abrir -->
+    <section id="vista-caja" class="vista" hidden>
+      <p class="saludo">¡Hola, <strong id="nombre-de"></strong>!</p>
+      <p class="sub" id="indicacion">Tocá la caja para descubrir a quién le regalás</p>
+
+      <button id="caja" class="caja" type="button" aria-label="Abrir la caja de regalo">
+        <span class="caja-tapa"><span class="lazo" aria-hidden="true"></span></span>
+        <span class="caja-cuerpo"></span>
+        <span class="caja-resultado" aria-live="polite">
+          <small>Tu amigo secreto es</small>
+          <strong id="nombre-para"></strong>
+        </span>
+      </button>
+
+      <div id="despues" class="despues" hidden>
+        <p class="secreto">🤫 ¡No le cuentes a nadie!</p>
+        <button id="repetir" class="boton-sec" type="button">Ver la animación otra vez</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Creado con amor para nuestra familia | by Impulso Digital NA 🚀</footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

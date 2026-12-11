@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Pruebas · Amigo Secreto 2026</title>
+  <style>body{font-family:monospace;background:#0b2b1f;color:#fffaf0;padding:16px;white-space:pre-wrap}</style>
+</head>
+<body>
+<div id="salida">Ejecutando pruebas…
+</div>
+<script type="module">
+  import { ejecutar } from './casos.js';
+  const salida = document.getElementById('salida');
+  const ok = await ejecutar((l) => { salida.textContent += l + '\n'; });
+  document.body.dataset.resultado = ok ? 'ok' : 'fallo';
+</script>
+</body>
+</html>

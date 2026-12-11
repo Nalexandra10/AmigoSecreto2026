@@ -1,0 +1,12 @@
+{
+  "name": "amigo-secreto-2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Amigo Secreto 2026 - sorteo familiar con enlaces privados cifrados",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "sortear": "node generar-sorteo.js",
+    "test": "node pruebas/test-sorteo.js"
+  }
+}
